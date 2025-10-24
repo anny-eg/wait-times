@@ -22,7 +22,7 @@ parks = {'5': 'Epcot', '6': 'Magic Kingdom', '7': 'Hollywood Studios', '8': 'Ani
 
 while True:
     agora = datetime.now()
-    if agora.strftime("%H:%M") == "16:50":
+    if agora.strftime("%H:%M") == "00:00":
         while True:
             for parkID in parks.keys():
                 url = f"https://queue-times.com/parks/{parkID}/queue_times.json"
@@ -45,4 +45,5 @@ while True:
                 except Exception as e:
                     print("⚠️ Erro ao enviar para GitHub:", e)
             time.sleep(5 * 60)
+
     time.sleep(1 * 60)
